@@ -42,7 +42,7 @@ Ao concluir a tarefa, utilize o modelo para documentar os prompts e as informaç
 
 O preenchimento pode ser realizado manualmente ou com o auxílio do próprio LLM, a partir do histórico de interações.
 
-Caso opte por utilizar o próprio LLM para extrair as informações da documentação, aqui está uma [sugestão de propmt](docs/sugestao-prompt.md) para instruir o LLM.
+Caso opte por utilizar o próprio LLM para extrair as informações da documentação, aqui está uma [sugestão de prompt](docs/sugestao-prompt.md) para instruir o LLM.
 
 
 ### 4. Responda ao formulário de avaliação
@@ -59,7 +59,7 @@ Seu feedback contribuirá para a avaliação da clareza, da aplicabilidade e da 
 |---|---|
 | [Modelo de documentação](modelo-documentacao.zip) | Arquivo para importação no Confluence. |
 | [Tutorial de importação](docs/tutorial-importacao.md) | Instruções para configuração e importação do modelo. |
-| [Sugestão de propmt](docs/sugestao-prompt.md) | Sugestão de prompt para enviar ao LLM caso opte por utilizá-lo para extarir os dados que serão documentados. |
+| [Sugestão de prompt](docs/sugestao-prompt.md) | Sugestão de prompt para enviar ao LLM caso opte por utilizá-lo para extrair os dados que serão documentados. |
 
 ## Observações
 
