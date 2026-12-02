@@ -42,14 +42,13 @@ Ao concluir a tarefa, utilize o modelo para documentar os prompts e as informaç
 
 O preenchimento pode ser realizado manualmente ou com o auxílio do próprio LLM, a partir do histórico de interações.
 
-Caso opte por utilizar o próprio LLM para extrair as informações da documentação, aqui está uma [sugestão de prompt](docs/sugestao-prompt.md) para instruir o LLM.
-
+Caso opte por utilizar o próprio LLM para extrair as informações que serão documentadas, segue uma [sugestão de prompt](docs/sugestao-prompt.md) para auxiliar nesse processo.
 
 ### 4. Responda ao formulário de avaliação
 
 Após experimentar o modelo, responda ao formulário de avaliação:
 
-**[LINK DO FORMULÁRIO](https://forms.gle/VttsDELViET89n5j6)**
+**[Acessar o formulário de avaliação](https://forms.gle/VttsDELViET89n5j6)**
 
 Seu feedback contribuirá para a avaliação da clareza, da aplicabilidade e da utilidade do modelo, bem como para a identificação de possíveis melhorias.
 
