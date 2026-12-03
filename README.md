@@ -8,6 +8,11 @@ A proposta tem como objetivo facilitar o registro, o compartilhamento e a reutil
 
 ## Estrutura do modelo
 
+O modelo de documentação completo, incluindo seus campos, subcampos e instruções de preenchimento, pode ser consultado diretamente neste repositório, sem a necessidade de criar
+uma conta no Confluence.
+
+[Visualizar o modelo de documentação](modelo/README.md)
+
 O modelo é composto por cinco elementos principais:
 
 - **Objetivo da tarefa:** finalidade da tarefa de desenvolvimento.
@@ -59,6 +64,7 @@ Seu feedback contribuirá para a avaliação da clareza, da aplicabilidade e da 
 | [Modelo de documentação](modelo-documentacao.zip) | Arquivo para importação no Confluence. |
 | [Tutorial de importação](docs/tutorial-importacao.md) | Instruções para configuração e importação do modelo. |
 | [Sugestão de prompt](docs/sugestao-prompt.md) | Sugestão de prompt para enviar ao LLM caso opte por utilizá-lo para extrair os dados que serão documentados. |
+| [Visualizar modelo de documentação](modelo/README.md) | Versão navegável do modelo completo em Markdown, sem necessidade de acesso ao Confluence. |
 
 ## Observações
 
